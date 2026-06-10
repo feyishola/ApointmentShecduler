@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "5Y2QSDJx/9I=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\f-ologunebi\\Desktop\\mydev\\tuts\\AppointmentScheduler\\src\\AppointmentScheduler.Application\\AppointmentScheduler.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\f-ologunebi\\.nuget\\packages\\fluentvalidation\\11.9.2\\fluentvalidation.11.9.2.nupkg.sha512",
+    "C:\\Users\\f-ologunebi\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\11.9.2\\fluentvalidation.dependencyinjectionextensions.11.9.2.nupkg.sha512",
+    "C:\\Users\\f-ologunebi\\.nuget\\packages\\mediatr\\12.4.1\\mediatr.12.4.1.nupkg.sha512",
+    "C:\\Users\\f-ologunebi\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\f-ologunebi\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\f-ologunebi\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.3\\microsoft.extensions.logging.abstractions.8.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

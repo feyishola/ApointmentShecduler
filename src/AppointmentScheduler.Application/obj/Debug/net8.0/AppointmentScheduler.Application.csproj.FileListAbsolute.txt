@@ -1,0 +1,15 @@
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\bin\Debug\net8.0\AppointmentScheduler.Application.deps.json
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\bin\Debug\net8.0\AppointmentScheduler.Application.dll
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\bin\Debug\net8.0\AppointmentScheduler.Application.pdb
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\bin\Debug\net8.0\AppointmentScheduler.Domain.dll
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\bin\Debug\net8.0\AppointmentScheduler.Domain.pdb
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\obj\Debug\net8.0\AppointmentScheduler.Application.csproj.AssemblyReference.cache
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\obj\Debug\net8.0\AppointmentScheduler.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\obj\Debug\net8.0\AppointmentScheduler.Application.AssemblyInfoInputs.cache
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\obj\Debug\net8.0\AppointmentScheduler.Application.AssemblyInfo.cs
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\obj\Debug\net8.0\AppointmentScheduler.Application.csproj.CoreCompileInputs.cache
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\obj\Debug\net8.0\Appointm.7BF7BE16.Up2Date
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\obj\Debug\net8.0\AppointmentScheduler.Application.dll
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\obj\Debug\net8.0\refint\AppointmentScheduler.Application.dll
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\obj\Debug\net8.0\AppointmentScheduler.Application.pdb
+C:\Users\f-ologunebi\Desktop\mydev\tuts\AppointmentScheduler\src\AppointmentScheduler.Application\obj\Debug\net8.0\ref\AppointmentScheduler.Application.dll

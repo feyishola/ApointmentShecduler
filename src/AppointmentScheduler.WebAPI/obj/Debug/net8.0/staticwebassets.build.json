@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "T6k6gHYvQBveEJ1qX+V8zpgW36tfkCudhYFLvWSDmYA=",
+  "Source": "AppointmentScheduler.WebAPI",
+  "BasePath": "_content/AppointmentScheduler.WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

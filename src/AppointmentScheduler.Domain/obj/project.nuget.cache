@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ByLLvStmhYU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\f-ologunebi\\Desktop\\mydev\\tuts\\AppointmentScheduler\\src\\AppointmentScheduler.Domain\\AppointmentScheduler.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\f-ologunebi\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
