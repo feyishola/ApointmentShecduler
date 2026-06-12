@@ -83,3 +83,30 @@ public class BookAppointmentCommandHandler : IRequestHandler<BookAppointmentComm
             service.DurationMinutes, service.Price, a.StartTime, a.EndTime,
             a.Status, a.Notes, a.CancellationReason, a.CreatedAt);
 }
+
+
+
+// if i had not used the unit of work pattern, i would have had to inject multiple repositories into this handler, which would have made the code more complex and harder to maintain. By using the unit of work, i can simply inject a single instance that provides access to all the necessary repositories, making the code cleaner and more cohesive.
+
+/***
+ * // ALTERNATIVE DESIGN (Not used in your codebase)
+public class BookAppointmentCommandHandler
+{
+    private readonly IRepository<User> _userRepo;
+    private readonly IRepository<Service> _serviceRepo;
+    private readonly IRepository<Appointment> _appointmentRepo;
+    private readonly IRepository<AvailabilitySlot> _slotRepo;
+    private readonly IUnitOfWork _unitOfWork; // Still need this for SaveChanges!
+
+    // Constructor would be MASSIVE
+    public BookAppointmentCommandHandler(
+        IRepository<User> userRepo,
+        IRepository<Service> serviceRepo,
+        IRepository<Appointment> appointmentRepo,
+        IRepository<AvailabilitySlot> slotRepo,
+        IUnitOfWork unitOfWork)
+    {
+        // 5 parameters just for data access!
+    }
+}
+ ***/

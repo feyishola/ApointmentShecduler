@@ -42,6 +42,7 @@ public class AppointmentReminderJob
     }
 
     public async Task ProcessUpcomingRemindersAsync()
+    // Processes all upcoming appointment reminders within the specified time window.
     {
         var reminderWindow = DateTime.UtcNow.AddHours(24);
         var notifyAfter = DateTime.UtcNow.AddHours(23);

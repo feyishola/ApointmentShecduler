@@ -53,3 +53,7 @@ public class ExceptionMiddleware
 }
 
 public record ErrorResponse(int StatusCode, string Message, object? Errors = null);
+
+
+// The ExceptionMiddleware class is a custom middleware component that handles exceptions thrown during the processing of HTTP requests in the ASP.NET Core application. It catches any unhandled exceptions, logs the error details, and returns a standardized JSON response with an appropriate HTTP status code and error message based on the type of exception. This middleware helps improve the robustness and user experience of the API by providing consistent error handling and informative responses to clients when errors occur. 
+// The ErrorResponse record is a simple data structure used to represent the error response sent back to clients,

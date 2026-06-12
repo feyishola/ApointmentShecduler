@@ -64,8 +64,8 @@ if (app.Environment.IsDevelopment())
 
 app.UseMiddleware<ExceptionMiddleware>();
 
-app.UseAuthentication();
-app.UseAuthorization();
+app.UseAuthentication(); // This line adds the authentication middleware to the request pipeline, which is responsible for validating incoming requests based on the configured authentication scheme (in this case, JWT Bearer tokens). By including this middleware, we ensure that any API endpoints that require authentication will properly validate the JWT tokens provided in the Authorization header of incoming requests, allowing us to secure our API and manage user access effectively.
+app.UseAuthorization(); // This line adds the authorization middleware to the request pipeline, which is responsible for enforcing authorization policies and checking user permissions for accessing specific API endpoints. By including this middleware after the authentication middleware, we ensure that once a user is authenticated, their permissions and roles will be evaluated against the defined authorization policies to determine if they are allowed to access the requested resource. This helps us implement role-based access control and secure our API endpoints based on user roles and permissions.
 
 app.UseHangfireDashboard("/hangfire", new DashboardOptions
 {
