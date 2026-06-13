@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AppointmentScheduler.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+716ad54cebdf42f45f6d47f8620982fa13268f96")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cc4d110b32b36509d8c12bfd0e1afeefb03f3ba5")]
 [assembly: System.Reflection.AssemblyProductAttribute("AppointmentScheduler.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AppointmentScheduler.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
